@@ -4,10 +4,8 @@ import { msgMaker } from '../mqtt/msgMaker.js'
 
 
 function setHeater(data) {
-    if (!HEATER(data)) {
+    if (HEATER(data)) {
         let node = data.node
-
-        console.log(node)
 
         let msg = { 
             node: '', 
