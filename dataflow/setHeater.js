@@ -7,6 +7,8 @@ function setHeater(data) {
     if (!HEATER(data)) {
         let node = data.node
 
+        console.log(node)
+
         let msg = { 
             node: '', 
             group: 'heater', 
