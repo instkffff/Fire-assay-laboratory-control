@@ -49,7 +49,7 @@ function setHeatWatt(data) {
         console.log(percent)
 
         const msg = {
-            node: scada,
+            node: node,
             group: 'heater',
             tag: 'PH',
             value: percent,
