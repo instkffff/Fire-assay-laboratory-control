@@ -9,6 +9,7 @@ import { setValve } from '../dataflow/setValve.js';
 import { setVfd } from '../dataflow/setVfd.js';
 import { setVfdDirect } from '../dataflow/setVfdDirect.js';
 import { setHeater } from '../dataflow/setHeater.js';
+import { setHeatWatt } from '../dataflow/setHeatWatt.js';
 
 
 
@@ -35,6 +36,7 @@ const handleMain = (msgString) => {
         syncData(data);
         setValve(data);
         setHeater(data);
+        setHeatWatt(data);
         if (VfdSet) {
             // 直接设置 易损坏风阀执行器
             setVfdDirect(data);
