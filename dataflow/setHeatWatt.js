@@ -51,8 +51,8 @@ function setHeatWatt(data) {
         const msg = {
             node: scada,
             group: 'heater',
-            key: 'PH',
-            percent: percent,
+            tag: 'PH',
+            value: percent,
         }
 
         const message = msgMaker(msg)
