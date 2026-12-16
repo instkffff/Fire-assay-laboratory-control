@@ -30,12 +30,12 @@ const dataLink = {
             [
                 ['System1', 'System2'],
                 ['heater'],
-                ['tempPV', 'on_off']
+                ['tempPV']
             ],
             [
                 ['Scada1', 'Scada2'],
                 ['system'],
-                ['tempPV', 'on_off']
+                ['tempPV']
             ]
         ],
     4:
