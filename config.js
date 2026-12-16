@@ -18,7 +18,7 @@ const System1 = {
     valve5: ['windSet', 'windNeed', 'windReal', 'windL', 'windH'],
     valve6: ['windSet', 'windNeed', 'windReal', 'windL', 'windH'],
     valve7: ['windSet', 'windNeed', 'windReal', 'windL', 'windH'],
-    heater: ['tempPV', 'tempSV', 'on_off']
+    heater: ['tempPV', 'tempSV', 'on_off', 'PH']
 }
 
 const System2 = {
@@ -29,7 +29,7 @@ const System2 = {
     valve5: ['windSet', 'windNeed', 'windReal', 'windL', 'windH'],
     valve6: ['windSet', 'windNeed', 'windReal', 'windL', 'windH'],
     valve7: ['windSet', 'windNeed', 'windReal', 'windL', 'windH'],
-    heater: ['tempPV', 'tempSV', 'on_off']
+    heater: ['tempPV', 'tempSV', 'on_off', 'PH']
 }
 
 const Switch = {
