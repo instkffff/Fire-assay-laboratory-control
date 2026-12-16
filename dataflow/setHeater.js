@@ -18,6 +18,7 @@ function setHeater(data) {
             msg.node = 'System1'
             msg.value = data.values.on_off - 2
 
+            console.log(msg)
             const message = msgMaker(msg)
             mqttPublish(reqWrite, JSON.stringify(message))
         }
@@ -26,6 +27,7 @@ function setHeater(data) {
             msg.node = 'System2'
             msg.value = data.values.on_off - 2
 
+            console.log(msg)
             const message = msgMaker(msg)
             mqttPublish(reqWrite, JSON.stringify(message))
         }
