@@ -23,9 +23,12 @@ function wattPercent(heatWatt, wind, tempAim, tempCur) {
 }
 
 function setHeatWatt(data) {
+
     if (HEATERSV(data) || HEATERPV(data)) {
 
         let node = data.node
+
+        console.log('setHeatWatt', node)
 
         let scada = ''
         
@@ -51,7 +54,7 @@ function setHeatWatt(data) {
             key: 'PH',
             percent: percent,
         }
-        
+
         const message = msgMaker(msg)
 
         mqttPublish(reqWrite, JSON.stringify(message))
