@@ -44,6 +44,8 @@ function setHeatWatt(data) {
 
         let wind = getValue(scada, 'heater', 'windInNeed')
 
+        console.log(wind, tempSV, tempPV)
+
         const percent = wattPercent(heatWatt, wind, tempSV, tempPV)
 
         console.log(percent)
