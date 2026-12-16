@@ -1,4 +1,4 @@
-import { HEATERSV, HEATERPV } from './trigger.js'
+import { HEATERSV, HEATERPV, HEATERWIND } from './trigger.js'
 import { getValue } from '../sqlite/read.js'
 
 import { mqttPublish, reqWrite } from '../mqtt/mqtt.js'
@@ -24,7 +24,7 @@ function wattPercent(heatWatt, wind, tempAim, tempCur) {
 
 function setHeatWatt(data) {
 
-    if (HEATERSV(data) || HEATERPV(data)) {
+    if (HEATERSV(data) || HEATERPV(data) || HEATERWIND(data)) {
 
         let node = data.node
 
