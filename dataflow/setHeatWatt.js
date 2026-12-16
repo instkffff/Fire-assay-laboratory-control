@@ -52,6 +52,8 @@ function setHeatWatt(data) {
             percent: percent,
         }
 
+        console.log(msg)
+
         const message = msgMaker(msg)
 
         mqttPublish(reqWrite, JSON.stringify(message))
