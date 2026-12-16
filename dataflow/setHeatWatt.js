@@ -40,7 +40,7 @@ function setHeatWatt(data) {
 
         let tempPV = getValue(node, 'heater', 'tempPV')
 
-        let tempSV = getValue(node, 'heater', 'tempSV')
+        let tempSV = getValue(scada, 'heater', 'tempSV')
 
         let wind = getValue(scada, 'heater', 'windInNeed')
 
