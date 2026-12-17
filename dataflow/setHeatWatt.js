@@ -6,6 +6,7 @@ import { msgMaker } from '../mqtt/msgMaker.js'
 
 // 加热器总功率
 const heatWatt = 4500
+const maxWind = 5000
 
 function wattPercent(heatWatt, wind, tempAim, tempCur) {
     const tempDiff = tempAim - tempCur
@@ -31,20 +32,26 @@ function setHeatWatt(data) {
         console.log('setHeatWatt', node)
 
         let scada = ''
+
+        let wind = 0
+
+        let vfdIn1 = getValue('Switch', 'vfd', 'vfdIn1')
+
+        let vfdIn2 = getValue('Switch', 'vfd', 'vfdIn2')
         
         if (node === 'System1') {
             scada = 'Scada1'
+            wind = maxWind*vfdIn1/20000
         } else if (node === 'System2') {
             scada = 'Scada2'
+            wind = maxWind*vfdIn2/20000
         }
 
         let tempPV = getValue(node, 'heater', 'tempPV')
 
         let tempSV = getValue(scada, 'system', 'tempSV')
 
-        let wind = getValue(scada, 'system', 'windInNeed')
-
-        console.log(wind, tempSV, tempPV)
+        console.log(vfdIn1, vfdIn2, tempSV, tempPV)
 
         const percent = wattPercent(heatWatt, wind, tempSV, tempPV)
 
