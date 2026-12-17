@@ -36,6 +36,8 @@ const setVfdDirect = async (data) => {
     const S2f1Value = clamp(scaleValue(getValue('Scada2', 'vfd', 'f1')), 4000, 20000)
     const S2f2Value = clamp(scaleValue(getValue('Scada2', 'vfd', 'f2')), 4000, 20000)
 
+    console.log(S1f1Value, S1f2Value, S2f1Value, S2f2Value)
+
     // 3. 构造 MQTT 消息并发送
     const messages = [
         { node: 'Switch', group: 'vfd', tag: 'vfdIn1', value: S1f1Value },
