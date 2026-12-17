@@ -2,7 +2,6 @@ const triggerConfig = [
     { name: 'HEATER', nodes: ['Scada1', 'Scada2'], groups: ['system'], keys: ['on_off'] },
     { name: 'HEATERSV', nodes: ['System1', 'System2'], groups: ['heater'], keys: ['tempSV'] },
     { name: 'HEATERPV', nodes: ['System1', 'System2'], groups: ['heater'], keys: ['tempPV'] },
-    { name: 'HEATERWIND', nodes: ['Scada1', 'Scada2'], groups: ['system'], keys: ['windInNeed'] },
     { name: 'VFD', nodes: ['Scada1', 'Scada2'], groups: ['vfd'], keys: ['f1', 'f2'] },
 ]
 
