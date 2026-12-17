@@ -3,6 +3,7 @@ const triggerConfig = [
     { name: 'HEATERSV', nodes: ['System1', 'System2'], groups: ['heater'], keys: ['tempSV'] },
     { name: 'HEATERPV', nodes: ['System1', 'System2'], groups: ['heater'], keys: ['tempPV'] },
     { name: 'HEATERWIND', nodes: ['Scada1', 'Scada2'], groups: ['system'], keys: ['windInNeed'] },
+    { name: 'VFD', nodes: ['Scada1', 'Scada2'], groups: ['vfd'], keys: ['f1', 'f2'] },
 ]
 
 const asArray = (v) => (Array.isArray(v) ? v : [])
@@ -28,4 +29,4 @@ const makeTrigger = ({ name, ...config }) => {
 const triggers = {}
 triggerConfig.forEach(cfg => { triggers[cfg.name] = makeTrigger(cfg) })
 
-export const { HEATER, HEATERSV, HEATERPV, HEATERWIND } = triggers
+export const { HEATER, HEATERSV, HEATERPV, HEATERWIND, VFD } = triggers

@@ -6,6 +6,7 @@ import { msgMaker } from '../mqtt/msgMaker.js'
 
 // 加热器总功率
 const heatWatt = 4500
+// 最大风量
 const maxWind = 5000
 
 function wattPercent(heatWatt, wind, tempAim, tempCur) {

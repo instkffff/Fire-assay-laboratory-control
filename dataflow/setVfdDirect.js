@@ -2,6 +2,7 @@ import { getValue } from '../sqlite/read.js'
 import { mqttPublish, reqWrite } from '../mqtt/mqtt.js'
 import { msgMaker } from '../mqtt/msgMaker.js'
 import { VfdType } from '../config.js'
+import { VFD } from './trigger.js'
 
 // 触发后直接搬运
 // f1 到 vfdIn1 vfdOut1
@@ -25,11 +26,7 @@ const scaleValue = (val) => {
 }
 
 const setVfdDirect = async (data) => {
-    // 1. 数据校验 - 允许 f1、f2 触发
-    const isF1Trigger = data?.values?.f1 !== undefined
-    const isF2Trigger = data?.values?.f2 !== undefined
-
-    if (!isF1Trigger && !isF2Trigger) {
+    if (!VFD(data)) {
         return
     }
 
