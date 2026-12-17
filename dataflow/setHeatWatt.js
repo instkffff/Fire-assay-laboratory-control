@@ -52,11 +52,9 @@ function setHeatWatt(data) {
 
         let tempSV = getValue(scada, 'system', 'tempSV')
 
-        console.log(vfdIn1, vfdIn2, tempSV, tempPV)
-
         const percent = wattPercent(heatWatt, wind, tempSV, tempPV)
 
-        console.log(percent)
+        console.log('percent', percent, wind, tempSV, tempPV)
 
         const msg = {
             node: node,
