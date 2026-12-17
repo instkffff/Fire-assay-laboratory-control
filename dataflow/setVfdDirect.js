@@ -31,10 +31,10 @@ const setVfdDirect = async (data) => {
     }
 
     // 2. 获取 f1 和 f2 的值，换算并限制范围 [4000, 20000]
-    const S1f1Value = clamp(scaleValue(getValue('Scada1', 'vfd', 'f1')), 4000, 20000)
-    const S1f2Value = clamp(scaleValue(getValue('Scada1', 'vfd', 'f2')), 4000, 20000)
-    const S2f1Value = clamp(scaleValue(getValue('Scada2', 'vfd', 'f1')), 4000, 20000)
-    const S2f2Value = clamp(scaleValue(getValue('Scada2', 'vfd', 'f2')), 4000, 20000)
+    const S1f1Value = getValue('Scada1', 'vfd', 'f1')
+    const S1f2Value = getValue('Scada1', 'vfd', 'f2')
+    const S2f1Value = getValue('Scada2', 'vfd', 'f1')
+    const S2f2Value = getValue('Scada2', 'vfd', 'f2')
 
     console.log(S1f1Value, S1f2Value, S2f1Value, S2f2Value)
 
